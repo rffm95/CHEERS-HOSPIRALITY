@@ -723,3 +723,22 @@ h1 em,h2 em,h3 em{font-style:italic;font-weight:500;letter-spacing:-.02em}
 .mail-dialog-actions .text-link{justify-self:start;margin-top:var(--s3)}
 .mail-dialog-close{position:absolute;top:var(--s3);right:var(--s3);width:44px;height:44px;border:0;background:transparent;color:var(--ink-2);font-size:28px;line-height:1;cursor:pointer}
 .mail-dialog-close:hover{color:var(--ink)}
+/* Real case (Costa Blanca, Nov 2026): anonymised results block on the hotel page */
+.case2 h2{max-width:15em;margin-bottom:var(--s6)}
+.case2-lead{max-width:62ch;color:var(--ink-2)}
+.case2-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:var(--s9) 0 var(--s8);border-top:2px solid var(--ink)}
+.case2-stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:var(--s5) var(--s5) var(--s5) 0}
+.case2-stats div+div{padding-left:var(--s5);border-left:1px solid var(--rule)}
+.case2-stats dd{margin:0 0 var(--s3);font:400 clamp(40px,4.6vw,72px)/1 var(--display);color:var(--neon);white-space:nowrap}
+.case2-stats dt{font-size:15px;line-height:1.5;color:var(--ink-2);max-width:26ch}
+.case2-table{overflow-x:auto}
+.case2-table table{width:100%;border-collapse:collapse;font-size:16px}
+.case2-table th,.case2-table td{padding:var(--s4) var(--s4) var(--s4) 0;text-align:left;vertical-align:baseline;border-bottom:1px solid var(--rule)}
+.case2-table thead th{font:700 var(--fs-label)/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);border-bottom:2px solid var(--ink)}
+.case2-table tbody th{font-weight:600;color:var(--ink)}
+.case2-table tbody td:nth-child(2){font:400 24px/1 var(--display);color:var(--ink);white-space:nowrap}
+.case2-table tfoot th,.case2-table tfoot td{border-bottom:0;padding-top:var(--s5);font:400 clamp(22px,2vw,30px)/1.2 var(--display);color:var(--ink)}
+.case2-table tfoot td span{color:var(--accent);font-style:italic}
+.case2-note{max-width:70ch;margin-top:var(--s6);font-size:14px;color:var(--ink-3)}
+@media (max-width:900px){.case2-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.case2-stats div:nth-child(3){padding-left:0;border-left:0}.case2-stats div:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media (max-width:560px){.case2-table thead{display:none}.case2-table tr{display:grid;grid-template-columns:1fr auto;column-gap:var(--s4);padding:var(--s4) 0;border-bottom:1px solid var(--rule)}.case2-table th,.case2-table td{border:0;padding:2px 0}.case2-table tbody td:nth-child(3),.case2-table tbody td:nth-child(4){font-size:14px;color:var(--ink-3)}.case2-table tbody td:nth-child(4){text-align:right}.case2-table tfoot td{grid-column:1/-1}}
