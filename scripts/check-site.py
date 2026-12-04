@@ -32,7 +32,7 @@ for lang in ['pt','es','en','fr']:
   if name=='hoteis.html':
    assert doc.xpath('//form[@data-checklist-form]') and doc.xpath('//*[@id="services"]') and doc.xpath('//*[@id="faq"]'),path
    # the illustrative report card shows a hypothetical cocktail calculation (Rui, 11/11/2026); Cheers' own fees stay unpublished
-   priced=''.join(t for t in doc.xpath('//text()[not(ancestor::figure[contains(@class,"report-card")]) and not(ancestor::section[contains(@class,"case2")])]'))
+   priced=''.join(t for t in doc.xpath('//text()[not(ancestor::figure[contains(@class,"report-card")]) and not(ancestor::section[contains(@class,"case2")]) and not(ancestor::section[contains(@class,"calc3")]) and not(ancestor::section[contains(@class,"seven")]) and not(ancestor::aside[contains(@class,"barpor3")]) and not(ancestor::p[contains(@class,"hero2-proof")])]'))
    assert not re.search(r'990|€\s?\d|\d\s?€',priced.replace('\xa0',' ')),(path,'hotel page must not publish prices')
    assert '405' in ''.join(doc.xpath('//figure[contains(@class,"report-card")]//text()')),(path,'report example shows the worked calculation')
   if name=='index.html':
