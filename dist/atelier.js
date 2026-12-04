@@ -144,3 +144,18 @@ if(typeof document!=='undefined')(()=>{
  window.__cheersMailOpen=open;
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="mailto:"]');if(!a||a.closest('form,.mail-dialog')||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopImmediatePropagation();open(a.href);},true);
 })();
+
+// Hotel page revenue calculator (04/12/2026): illustrative simulation, same formula as calcResults() in hotels-revenue.mjs.
+if(typeof document!=='undefined')(()=>{
+ const fmt=(n,lang,dec=0)=>{const [i,d]=Number(n).toFixed(dec).split('.');const th={pt:'.',es:'.',en:',',fr:' '}[lang]||'.';return i.replace(/\B(?=(\d{3})+(?!\d))/g,th)+(d?(lang==='en'?'.':',')+d:'');};
+ const eur=(n,lang,dec=0)=>lang==='en'?'€'+fmt(n,lang,dec):fmt(n,lang,dec)+' €';
+ document.querySelectorAll('[data-revenue-calc]').forEach(form=>{
+  const lang=form.dataset.lang||'pt',box=form.closest('.calc3');
+  const num=(name,min,max)=>{const v=parseFloat(String(form.elements[name].value).replace(',','.'));return Number.isFinite(v)?Math.min(max,Math.max(min,v)):min;};
+  const run=()=>{const rooms=num('rooms',0,2000),occ=num('occ',0,100),gpr=num('gpr',0,4),extra=num('extra',0,50),margin=num('margin',0,100),hotels=Math.round(num('hotels',1,500));
+   const month=rooms*occ/100*gpr*30*extra,year=month*12,out={year:eur(year,lang),month:eur(month,lang),margin:eur(year*margin/100,lang),group:eur(year*hotels,lang),barpor:eur(extra*gpr,lang,2)};
+   for(const [k,v] of Object.entries(out)){const el=box.querySelector('[data-out="'+k+'"]');if(el&&el.textContent!==v){el.textContent=v;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick');}}
+   box.classList.toggle('calc3-solo',hotels<=1);};
+  form.addEventListener('input',run);form.addEventListener('submit',e=>{e.preventDefault();run();});run();
+ });
+})();

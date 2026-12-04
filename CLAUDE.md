@@ -54,3 +54,10 @@ Site estático (sem frameworks) da Cheers Experiences: consultoria de bar para h
 - `npm run preview` — cria `../Cheers-Experiences-Preview.html`, um ficheiro único para rever o site sem o publicar.
 
 O formulário de hotéis ("Pedir uma proposta") envia por FormSubmit (POST normal, sem fetch) diretamente para info@cheersexperiences.com, a pedido do Rui em 30/10/2026; o envio por fetch/AJAX tinha falhado nesse dia. Tem WhatsApp como alternativa. O formulário de eventos prepara o pedido no WhatsApp, com alternativa por email.
+
+## Página de hotéis para administrações (aprovada pelo Rui e publicada em 04/12/2026)
+
+- Posicionamento: vender faturação que o bar ainda não capta e rentabilidade por hóspede a diretores e administrações de grupos hoteleiros; formação e cartas são "os meios", não o produto. Textos em `src/hotels-revenue.mjs` (4 línguas), ligados em `src/template.mjs` (`revenueSections`).
+- Ordem da página: topo ("Saber quanto fatura o seu bar é fácil…", prova ≈ 49.000 €/ano da Costa Blanca) → calculadora (`#calc`, simulação ilustrativa; JS no fim de `src/atelier.js`) → 7 sítios onde a faturação fica por captar → caso real → relatório → método + "5 números" que pedimos antes da visita → Cheers Bar Performance Index (25/25/20/15/10/5) + BarPOR (`#index`) → serviços (com "O que entregamos / Os meios") → grupos hoteleiros (`#groups`: piloto, crédito total se o grupo avançar em 30 dias, BarPOR de todos os hotéis, relatório para a administração) → equipa, checklist, perguntas, contacto.
+- Estatísticas externas só com fonte confirmada: hoje só 3 do NIQ 2026 (EUA): 61 %, 88 %, quase 2 em 5. Os 46 %, 40 % e +31 % do boletim não foram encontrados nas fontes; não usar.
+- `check-site.py`: a regra "sem preços" ignora `.report-card`, `.case2`, `.calc3`, `.seven`, `.barpor3` e `.hero2-proof` (são valores de oportunidade, não preços da Cheers).

@@ -3,12 +3,12 @@
 // Do not invent testimonials, clients, logos or figures: the report card is a labelled illustration of the format.
 export const hotels={
  pt:{
-  pageTitle:'Consultoria de bar para hotéis de luxo · Mystery Guest Bar Audit | Cheers Experiences',
+  pageTitle:'Receita de bar para hotéis de luxo e grupos hoteleiros · Mystery Guest Bar Audit | Cheers Experiences',
   meta:'Consultoria de bar para hotéis de 4 e 5 estrelas no Sul da Europa. Mystery Guest Bar Audit: vivemos o bar como hóspedes, fazemos as contas com as vendas reais e entregamos um plano com cada oportunidade quantificada em euros. Sob orçamento.',
   eyebrow:'Consultoria de bar · Hotéis 4 e 5 estrelas',
   hero:'O bar é a sala de estar do seu hotel. <em>Deve ser também das mais rentáveis.</em>',
   lead:'Avaliamos o bar como um hóspede exigente e depois por dentro, com a direção. Em 7 dias recebe um plano com cada oportunidade quantificada em euros.',
-  heroCTA:'Pedir disponibilidade para o meu hotel', heroLink:'Ver o método',
+  heroCTA:'Descobrir quanto o meu bar pode faturar', heroLink:'Ver o método',
   imageAlt:'Bartender a coar um cocktail para uma taça, ao balcão de um bar.',
   valueTitle:'Hóspedes de luxo reparam em tudo. <em>A margem também.</em>',
   valueIntro:'Os bares de hotel perdem valor em três sítios que raramente aparecem num relatório financeiro.',
@@ -51,12 +51,12 @@ export const hotels={
   footerEvents:'Bar para casamentos ou eventos?', digital:'Menus digitais e ecrãs'
  },
  es:{
-  pageTitle:'Consultoría de bar para hoteles de lujo · Mystery Guest Bar Audit | Cheers Experiences',
+  pageTitle:'Ingresos de bar para hoteles de lujo y grupos hoteleros · Mystery Guest Bar Audit | Cheers Experiences',
   meta:'Consultoría de bar para hoteles de 4 y 5 estrellas en el sur de Europa. Mystery Guest Bar Audit: vivimos el bar como huéspedes, hacemos las cuentas con las ventas reales y entregamos un plan con cada oportunidad cuantificada en euros. Bajo presupuesto.',
   eyebrow:'Consultoría de bar · Hoteles 4 y 5 estrellas',
   hero:'El bar es el salón de su hotel. <em>También debería ser de los más rentables.</em>',
   lead:'Evaluamos el bar como un huésped exigente y después por dentro, con la dirección. En 7 días recibe un plan con cada oportunidad cuantificada en euros.',
-  heroCTA:'Solicitar disponibilidad para mi hotel', heroLink:'Ver el método',
+  heroCTA:'Descubrir cuánto puede facturar mi bar', heroLink:'Ver el método',
   imageAlt:'Bartender colando un cóctel en una copa, en la barra de un bar.',
   valueTitle:'Los huéspedes de lujo se fijan en todo. <em>El margen también.</em>',
   valueIntro:'Los bares de hotel pierden valor en tres lugares que rara vez aparecen en un informe financiero.',
@@ -99,12 +99,12 @@ export const hotels={
   footerEvents:'¿Bar para bodas o eventos?', digital:'Menús digitales y pantallas'
  },
  en:{
-  pageTitle:'Bar consultancy for luxury hotels · Mystery Guest Bar Audit | Cheers Experiences',
+  pageTitle:'Bar revenue for luxury hotels and hotel groups · Mystery Guest Bar Audit | Cheers Experiences',
   meta:'Bar consultancy for 4 and 5-star hotels in Southern Europe. Mystery Guest Bar Audit: we experience the bar as guests, do the maths with actual sales, and deliver a plan with every opportunity valued in euros. Quoted per hotel.',
   eyebrow:'Bar consultancy · 4 and 5-star hotels',
   hero:'The bar is your hotel’s living room. <em>It should also be one of its most profitable.</em>',
   lead:'We assess the bar as a demanding guest, then from the inside with management. Within 7 days you receive a plan with every opportunity valued in euros.',
-  heroCTA:'Check availability for my hotel', heroLink:'See the approach',
+  heroCTA:'Find out what my bar could earn', heroLink:'See the approach',
   imageAlt:'A bartender fine-straining a cocktail into a coupe at the bar.',
   valueTitle:'Luxury guests notice everything. <em>So does the margin.</em>',
   valueIntro:'Hotel bars lose value in three places that rarely show up in a financial report.',
@@ -147,12 +147,12 @@ export const hotels={
   footerEvents:'Looking for a bar for a wedding or event?', digital:'Digital menus and screens'
  },
  fr:{
-  pageTitle:'Conseil en bar pour hôtels de luxe · Mystery Guest Bar Audit | Cheers Experiences',
+  pageTitle:'Revenus du bar pour hôtels de luxe et groupes hôteliers · Mystery Guest Bar Audit | Cheers Experiences',
   meta:'Conseil en bar pour hôtels 4 et 5 étoiles en Europe du Sud. Mystery Guest Bar Audit : nous vivons le bar en tant que clients, faisons les comptes avec les ventes réelles et remettons un plan où chaque opportunité est chiffrée en euros. Sur devis.',
   eyebrow:'Conseil en bar · Hôtels 4 et 5 étoiles',
   hero:'Le bar est le salon de votre hôtel. <em>Il devrait aussi être l’un des plus rentables.</em>',
   lead:'Nous évaluons le bar comme un client exigeant, puis de l’intérieur avec la direction. Sous 7 jours, vous recevez un plan où chaque opportunité est chiffrée en euros.',
-  heroCTA:'Demander une disponibilité pour mon hôtel', heroLink:'Voir la méthode',
+  heroCTA:'Découvrir ce que mon bar peut rapporter', heroLink:'Voir la méthode',
   imageAlt:'Un barman filtre un cocktail dans une coupe, au comptoir d’un bar.',
   valueTitle:'Une clientèle de luxe remarque tout. <em>La marge aussi.</em>',
   valueIntro:'Les bars d’hôtel perdent de la valeur à trois endroits qui apparaissent rarement dans un rapport financier.',
