@@ -137,7 +137,8 @@
   reveal.forEach(el=>observer.observe(el));
   document.querySelectorAll('.cnt').forEach(el=>observer.observe(el));
   if(fine.matches){
-   document.querySelectorAll('.button:not(.door .button)').forEach(magnetic);
+   // Keep navigation targets still and preserve the existing form interactions.
+   document.querySelectorAll('form .button:not(.door .button)').forEach(magnetic);
    parallax=[...document.querySelectorAll('.hero2-visual img,.hero-visual img')].map(el=>[el,-.09]);
    onScroll();
   }
