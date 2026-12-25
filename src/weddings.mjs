@@ -80,3 +80,10 @@ export const weddings = {
   contactTitle: "Shall we plan<br><em>your event bar?</em>", contactText: "Share the date, venue, guest numbers and type of event. Even if you have not chosen a format yet, we will help you define the next step.", metadata: "Bar service for weddings, corporate events and private parties | Cheers Experiences", description: "Cocktail bar service for weddings, corporate events and private parties: classic, signature and alcohol-free cocktails, with bartenders and bar equipment. Quote on request in Portugal, Spain and destinations across Southern Europe."
  }
 };
+// Short labels for the folded parts of the events page (25/12/2026), in the four languages.
+export const eventMore = {
+ pt: {includes: 'O que inclui', formats: 'Quem paga as bebidas? Bar aberto, venda no local ou modelo misto', scope: 'O que fica definido na proposta?', more: n => `Ler mais sobre ${n==='Beatriz'?'a':'o'} ${n}`},
+ es: {includes: 'Qué incluye', formats: '¿Quién paga las bebidas? Barra libre, venta en el evento o formato mixto', scope: '¿Qué se define en la propuesta?', more: n => `Leer más sobre ${n}`},
+ en: {includes: 'What is included', formats: 'Who pays for the drinks? Open bar, on-site sales or a mix of both', scope: 'What is agreed in the proposal?', more: n => `Read more about ${n}`},
+ fr: {includes: 'Ce qui est inclus', formats: 'Qui paie les boissons ? Open bar, vente sur place ou format mixte', scope: 'Qu’est-ce qui est défini dans la proposition ?', more: n => `En savoir plus sur ${n}`}
+};
