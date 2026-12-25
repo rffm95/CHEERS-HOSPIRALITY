@@ -35,6 +35,11 @@ Site estático (sem frameworks) da Cheers Experiences: consultoria de bar para h
 - Movimento sem bibliotecas (JS próprio): título revelado linha a linha, néon a "aquecer", reveals ao scroll, contadores nos números que já existem no texto, faixa "Onde trabalhamos" em movimento, botões magnéticos. Tudo desligado com `prefers-reduced-motion` e a página funciona sem JS.
 - Não há testemunhos nem números de resultados no site (e não se inventam): a faixa em movimento usa a linha "Onde trabalhamos" e os contadores usam só números do texto (dia 1, 2, 7, 10 minutos, 10 fugas, 4 auditorias).
 
+## Página de eventos mais curta (aprovada pelo Rui e publicada em 25/12/2026)
+
+- Ordem: topo → pacotes + "Como funciona" → três tipos de evento que abrem no próprio lugar (`<details class="event-type">`: `#wedding-value`, `#corporate`, `#private-parties`) → quintas e planners → equipa (Beatriz primeiro, biografias curtas com "Ler mais") → perguntas (inclui os formatos de bar e o âmbito da proposta) → contacto. Rótulos novos em `src/weddings.mjs` → `eventMore` (4 línguas).
+- Entrada: fontes de substituição com as mesmas medidas e `.door-actions` sem `transform`, para nada mexer ao carregar.
+
 ## Estrutura
 
 - `src/hotels.mjs` — textos da página de hotéis (desde 09/11/2026), da página de entrada e do contacto da Beatriz, em PT/ES/EN/FR.
